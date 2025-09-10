@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ner-enhancer-nltk"
+version = "0.1.0"
+description = "NER Enhancer using NLTK and regex recognizers"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name="Kaushika Semwal"}]
+dependencies = ["nltk>=3.6", "pandas>=1.0"]
+
+[project.urls]
+Homepage = "https://github.com/kaushikasemwal/ner-enhancer-nltk"
